@@ -1,0 +1,10 @@
+/dist/
+/demo3/build/*
+!/demo3/build/build_and_prog_game.tcl
+__pycache__/
+*.pyc
+.Xil/
+/demo3/esp32s3_hid/build/
+/demo3/esp32s3_hid/sdkconfig
+*.log
+*.jou

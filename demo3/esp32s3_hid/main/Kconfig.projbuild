@@ -1,0 +1,6 @@
+menu "Nexys A7 gamepad"
+    config FPGA_UART_RX_GPIO
+        int "FPGA UART receive GPIO"
+        range 0 48
+        default 18
+endmenu
